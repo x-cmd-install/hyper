@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 98753811,
       "digest": null,
-      "download_count": 142552,
+      "download_count": 142723,
       "created_at": "2023-01-07T20:51:48Z",
       "updated_at": "2023-01-07T20:51:51Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-arm64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 92046768,
       "digest": null,
-      "download_count": 424748,
+      "download_count": 425145,
       "created_at": "2023-01-07T21:02:13Z",
       "updated_at": "2023-01-07T21:02:15Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-arm64.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 95915,
       "digest": null,
-      "download_count": 39169,
+      "download_count": 39216,
       "created_at": "2023-01-07T21:02:13Z",
       "updated_at": "2023-01-07T21:02:13Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-arm64.dmg.blockmap"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 88240309,
       "digest": null,
-      "download_count": 10157254,
+      "download_count": 10159745,
       "created_at": "2023-01-07T21:02:40Z",
       "updated_at": "2023-01-07T21:02:43Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-arm64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 92011,
       "digest": null,
-      "download_count": 38729,
+      "download_count": 38778,
       "created_at": "2023-01-07T21:02:40Z",
       "updated_at": "2023-01-07T21:02:40Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-arm64.zip.blockmap"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 96065077,
       "digest": null,
-      "download_count": 337512,
+      "download_count": 337885,
       "created_at": "2023-01-07T20:59:45Z",
       "updated_at": "2023-01-07T20:59:48Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-x64.dmg"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 102425,
       "digest": null,
-      "download_count": 38804,
+      "download_count": 38855,
       "created_at": "2023-01-07T20:59:45Z",
       "updated_at": "2023-01-07T20:59:45Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-x64.dmg.blockmap"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 92284587,
       "digest": null,
-      "download_count": 5753542,
+      "download_count": 5754180,
       "created_at": "2023-01-07T20:58:28Z",
       "updated_at": "2023-01-07T20:58:31Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-x64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 97309,
       "digest": null,
-      "download_count": 38145,
+      "download_count": 38195,
       "created_at": "2023-01-07T20:58:28Z",
       "updated_at": "2023-01-07T20:58:28Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1-mac-x64.zip.blockmap"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 63737488,
       "digest": null,
-      "download_count": 143416,
+      "download_count": 143590,
       "created_at": "2023-01-07T20:55:16Z",
       "updated_at": "2023-01-07T20:55:18Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/hyper-3.4.1.aarch64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 97878022,
       "digest": null,
-      "download_count": 200024,
+      "download_count": 200213,
       "created_at": "2023-01-07T20:51:38Z",
       "updated_at": "2023-01-07T20:51:42Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-3.4.1.AppImage"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 67316016,
       "digest": null,
-      "download_count": 158780,
+      "download_count": 158958,
       "created_at": "2023-01-07T20:55:43Z",
       "updated_at": "2023-01-07T20:55:45Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/hyper-3.4.1.x86_64.rpm"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 73828760,
       "digest": null,
-      "download_count": 596339,
+      "download_count": 596747,
       "created_at": "2023-01-07T20:59:10Z",
       "updated_at": "2023-01-07T20:59:17Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-Setup-3.4.1.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 77276,
       "digest": null,
-      "download_count": 38120,
+      "download_count": 38169,
       "created_at": "2023-01-07T20:59:10Z",
       "updated_at": "2023-01-07T20:59:11Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/Hyper-Setup-3.4.1.exe.blockmap"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 86450114,
       "digest": null,
-      "download_count": 240686,
+      "download_count": 240912,
       "created_at": "2023-01-07T20:52:59Z",
       "updated_at": "2023-01-07T20:53:01Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/hyper_3.4.1_amd64.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 83218432,
       "digest": null,
-      "download_count": 39696,
+      "download_count": 39755,
       "created_at": "2023-01-07T20:52:20Z",
       "updated_at": "2023-01-07T20:52:22Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/hyper_3.4.1_amd64.snap"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 87179706,
       "digest": null,
-      "download_count": 155209,
+      "download_count": 155383,
       "created_at": "2023-01-07T20:52:33Z",
       "updated_at": "2023-01-07T20:52:36Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/hyper_3.4.1_arm64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 373,
       "digest": null,
-      "download_count": 38291,
+      "download_count": 38340,
       "created_at": "2023-01-07T20:55:45Z",
       "updated_at": "2023-01-07T20:55:46Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/latest-linux-arm64.yml"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 361,
       "digest": null,
-      "download_count": 38152,
+      "download_count": 38202,
       "created_at": "2023-01-07T20:55:45Z",
       "updated_at": "2023-01-07T20:55:46Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/latest-linux.yml"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 805,
       "digest": null,
-      "download_count": 275711,
+      "download_count": 276326,
       "created_at": "2023-01-07T21:02:44Z",
       "updated_at": "2023-01-07T21:02:44Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/latest-mac.yml"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 338,
       "digest": null,
-      "download_count": 40910,
+      "download_count": 40962,
       "created_at": "2023-01-07T20:59:17Z",
       "updated_at": "2023-01-07T20:59:18Z",
       "browser_download_url": "https://github.com/vercel/hyper/releases/download/v3.4.1/latest.yml"
