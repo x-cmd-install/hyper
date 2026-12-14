@@ -32,8 +32,8 @@ x install hyper
 
 评分最低的几项:
 
-- **Maintained** (0/10) — project is archived
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (0/10) — project is archived
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -50,7 +50,7 @@ x install hyper
 
 ## 流行度
 
-- **Star**: 44,728 · **Fork**: 3,561 · **开放 issue**: 3,824 · **贡献者**: 327
+- **Star**: 44,725 · **Fork**: 3,560 · **开放 issue**: 3,824 · **贡献者**: 327
 
 ## 累计统计
 
@@ -60,12 +60,12 @@ x install hyper
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-14 | 0 | 1 | 2 | 0 | 0 | 1 |
-| 90d | 2026-09-14 | 0 | 1 | 4 | 0 | 1 | 1 |
-| last180d | 2026-06-16 | 0 | 2 | 16 | 1 | 4 | 2 |
-| 360d | 2025-12-18 | 0 | 3 | 65 | 2 | 12 | 3 |
-| last720d | 2024-12-23 | 0 | 3 | 68 | 4 | 45 | 3 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-15 | 0 | 1 | 2 | 0 | 0 | 1 |
+| 90d | 2026-09-15 | 0 | 1 | 2 | 0 | 1 | 1 |
+| last180d | 2026-06-17 | 0 | 2 | 16 | 1 | 4 | 2 |
+| 360d | 2025-12-19 | 0 | 3 | 65 | 2 | 12 | 3 |
+| last720d | 2024-12-24 | 0 | 3 | 68 | 4 | 45 | 3 |
 
 ## Release 资产
 
@@ -102,4 +102,4 @@ hyper 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T14:56:19Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T15:12:22Z._
